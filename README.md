@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gregoryyoon/lite_browser-releases/releases/latest"><img src="https://img.shields.io/badge/Release-v0.2.19-brightgreen.svg?logo=github&logoColor=white" alt="Latest Release v0.2.19" /></a>
+  <a href="https://github.com/gregoryyoon/lite_browser-releases/releases/latest"><img src="https://img.shields.io/badge/Release-v0.2.20-brightgreen.svg?logo=github&logoColor=white" alt="Latest Release v0.2.20" /></a>
   <a href="https://github.com/gregoryyoon/lite_browser-releases/releases/latest"><img src="https://img.shields.io/badge/Platform-Windows%2064--bit-0078D4.svg?logo=windows&logoColor=white" alt="Platform Windows 64-bit" /></a>
   <a href="https://github.com/gregoryyoon/lite_browser-releases/releases/latest"><img src="https://img.shields.io/badge/Engine-CEF%20154%20(Chromium%20154)-FF6F00.svg?logo=googlechrome&logoColor=white" alt="CEF 154 / Chromium 154" /></a>
   <a href="https://github.com/gregoryyoon/lite_browser-releases/releases/latest"><img src="https://img.shields.io/badge/UI-Bento%20Grid%20%2F%20Lucide%20SVG-F7DF1E.svg?logo=javascript&logoColor=black" alt="Bento Grid & Lucide SVG" /></a>
@@ -66,7 +66,8 @@
 - **오프라인 PDF AI 심층 검색·Q&A & 페이지 점프**: 열린 PDF 문서의 본문 검색·질의응답·스캔 페이지 시각 분석과 답변 속 페이지 인용 클릭 즉시 이동을 오프라인 엔진으로 지원합니다.
 - **다운로드 폴더 AI 어시스턴트**: 다운로드 폴더의 PDF·Office 문서·압축파일·이미지를 오프라인 분석·검색하고, 승인 카드와 Windows 휴지통 보호를 거쳐 안전하게 폴더 정리 및 리포트 저장을 수행합니다.
 - **AI-Native 질문 카드 · 쇼츠/미디어 제작 & 컴팩트 도구카드**: 인터랙티브 의사결정 질문 카드, AI 이미지·음성 생성 및 9:16 쇼츠 영상 로컬 합성, 한눈에 보기 쉬운 1행 접이식 도구카드 타임라인을 제공합니다.
-- **Windows DPAPI 보안 볼트**: 사용자 로그인 세션 토큰 및 API 키를 Windows OS 수준 암호화(`CryptProtectData`)로 로컬에 안전하게 격리 보관합니다.
+- **온디맨드 통합 메모리 & CAPTCHA 사용자 개입 연동**: 한국어 2-gram 검색 기반 통합 메모리로 대화 맥락을 필요할 때 정확히 기억·활용하며, 화면에 CAPTCHA가 나타나면 자동 일시정지 후 사용자 해결 시 매끄럽게 작업을 이어갑니다.
+- **Windows DPAPI v2 다중 계정 보안 볼트**: 계정 자격 증명과 API 키를 Windows OS 수준 암호화(`CryptProtectData`)로 격리 보관하고, 사용자 승인 카드를 거친 안전한 스마트 자동 로그인을 지원합니다.
 
 ### 🔍 5. 지능형 옴니박스 & 스마트 북마크 (`lite://favorites`)
 - **통합 스마트 검색 카드**: 주소창 입력 시 북마크, 웹 검색, 방문 기록을 한 화면에서 통합 탐색하며 `#태그` 필터링을 지원합니다.
@@ -89,6 +90,7 @@
 - **완벽히 분리된 개인용 · 엔터프라이즈 에디션**: 기본 실행은 순수 일반 브라우저(개인용)로 가볍게 동작하며, 필요 시 설정(`lite://settings`)에서 엔터프라이즈 보안 모드로 전환해 업무 환경에 맞는 강력한 보안 기능을 활성화할 수 있습니다.
 - **탭 단위 2대 보안 모드 격리**: 일반 탭과 분리된 비영속 보안 탭으로 **내부 직원용(Work Zone Smart DLP: 사내/외부망 자동 감지, 개인 계정 읽기 전용 격리, 개인정보 마스킹, 화면 캡처 방지)** 과 **외부 개발자용(VDI Sandbox: 단말 보안 점검, 비인가 클라우드·파일 업로드 차단, 종료 시 Crypto-Wipe 완전 파기)** 을 지원합니다.
 - **생성형 AI 기밀 유출 방지 (GenAI DLP Guard)**: 외부 AI 서비스 및 내장 AI 사이드패널 사용 시 API 키, 사내 인프라 정보, 개인정보, 소스코드 유출을 실시간 탐지해 자동 익명화·승인 검토·차단을 수행합니다.
+- **Strict Zero-Extension 확장 차단**: 엔터프라이즈 모드에서 비인가 확장 프로그램 스토어 접속, 설치 팝업, 확장 패키지 다운로드를 전면 차단해 공급망 공격 표면을 제거합니다.
 
 ---
 
