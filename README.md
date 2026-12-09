@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gregoryyoon/lite_browser-releases/releases/latest"><img src="https://img.shields.io/badge/Release-v0.2.22-brightgreen.svg?logo=github&logoColor=white" alt="Latest Release v0.2.22" /></a>
+  <a href="https://github.com/gregoryyoon/lite_browser-releases/releases/latest"><img src="https://img.shields.io/badge/Release-v0.2.23-brightgreen.svg?logo=github&logoColor=white" alt="Latest Release v0.2.23" /></a>
   <a href="https://github.com/gregoryyoon/lite_browser-releases/releases/latest"><img src="https://img.shields.io/badge/Platform-Windows%2064--bit-0078D4.svg?logo=windows&logoColor=white" alt="Platform Windows 64-bit" /></a>
   <a href="https://github.com/gregoryyoon/lite_browser-releases/releases/latest"><img src="https://img.shields.io/badge/Engine-CEF%20154%20(Chromium%20154)-FF6F00.svg?logo=googlechrome&logoColor=white" alt="CEF 154 / Chromium 154" /></a>
   <a href="https://github.com/gregoryyoon/lite_browser-releases/releases/latest"><img src="https://img.shields.io/badge/UI-Bento%20Grid%20%2F%20Lucide%20SVG-F7DF1E.svg?logo=javascript&logoColor=black" alt="Bento Grid & Lucide SVG" /></a>
@@ -92,6 +92,7 @@
 - **탭 단위 2대 보안 모드 격리**: 일반 탭과 분리된 비영속 보안 탭으로 **내부 직원용(Work Zone Smart DLP: 사내/외부망 자동 감지, 개인 계정 읽기 전용 격리, 개인정보 마스킹, 화면 캡처 방지)** 과 **외부 개발자용(VDI Sandbox: 단말 보안 점검, 비인가 클라우드·파일 업로드 차단, 종료 시 Crypto-Wipe 완전 파기)** 을 지원합니다.
 - **생성형 AI 기밀 유출 방지 (GenAI DLP Guard)**: 외부 AI 서비스 및 내장 AI 사이드패널 사용 시 API 키, 사내 인프라 정보, 개인정보, 소스코드 유출을 실시간 탐지해 자동 익명화·승인 검토·차단을 수행합니다.
 - **Strict Zero-Extension 확장 차단**: 엔터프라이즈 모드에서 비인가 확장 프로그램 스토어 접속, 설치 팝업, 확장 패키지 다운로드를 전면 차단해 공급망 공격 표면을 제거합니다.
+- **Windows GPO(ADMX) 중앙 정책 배포 & Windows Event Log**: AD/Intune 그룹 정책으로 필드별 보안 정책 잠금을 중앙 배포하고, 멀티-NIC CIDR/DNS 기반 정밀 사내망 판별(VPN 지원) 및 Windows Application Event Log 감사 연동을 지원합니다.
 
 ---
 
